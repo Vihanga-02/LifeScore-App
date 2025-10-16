@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Path for the standard Alarm On icon, which includes the bell and a checkmark representation. -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M22,5.72L17.47,4.35L15.93,0L14.39,4.35L9.86,5.72L14.39,7.09L15.93,11.45L17.47,7.09L22,5.72M4,13C2.89,13 2,13.89 2,15L2,21C2,22.11 2.89,23 4,23L20,23C21.11,23 22,22.11 22,21L22,15C22,13.89 21.11,13 20,13L4,13M4,15L20,15L20,21L4,21L4,15M11.5,16C12.33,16 13,16.67 13,17.5C13,18.33 12.33,19 11.5,19C10.67,19 10,18.33 10,17.5C10,16.67 10.67,16 11.5,16M16.5,16C17.33,16 18,16.67 18,17.5C18,18.33 17.33,19 16.5,19C15.67,19 15,18.33 15,17.5C15,16.67 15.67,16 16.5,16Z" />
+</vector>

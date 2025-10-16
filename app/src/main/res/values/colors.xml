@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#6366F1</color>
+    <color name="primary_dark">#4F46E5</color>
+    <color name="primary_light">#A5B4FC</color>
+    <color name="primary_variant">#8B5CF6</color>
+
+    <!-- Secondary Colors -->
+    <color name="secondary">#b8008f</color>
+    <color name="secondary_dark">#980077</color>
+    <color name="secondary_light">#F9A8D4</color>
+
+    <!-- Mood Colors -->
+    <color name="mood_primary">#b8008f</color>
+    <color name="mood_primary_dark">#980077</color>
+    <color name="mood_light">#F9A8D4</color>
+
+    <!-- Settings Colors -->
+    <color name="settings_primary">#10B981</color>
+    <color name="settings_primary_dark">#059669</color>
+    <color name="settings_light">#D1FAE5</color>
+
+    <!-- Home Colors -->
+    <color name="home_primary">#8B5CF6</color>
+    <color name="home_primary_dark">#7C3AED</color>
+    <color name="home_light">#EDE9FE</color>
+
+    <!-- Background Colors -->
+    <color name="background_light">#F8FAFC</color>
+    <color name="background_white">#FFFFFF</color>
+    <color name="background_dark">#1E293B</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F1F5F9</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_tertiary">#9CA3AF</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_on_secondary">#FFFFFF</color>
+
+    <!-- System Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Status Colors -->
+    <color name="error">#EF4444</color>
+    <color name="error_dark">#DC2626</color>
+    <color name="success">#10B981</color>
+    <color name="success_dark">#059669</color>
+    <color name="warning">#F59E0B</color>
+    <color name="warning_dark">#D97706</color>
+    <color name="info">#3B82F6</color>
+    <color name="info_dark">#2563EB</color>
+
+    <!-- Progress Colors -->
+    <color name="progress_background">#E5E7EB</color>
+    <color name="progress_completed">#10B981</color>
+
+    <!-- Bottom Navigation Colors -->
+    <color name="bottom_nav_selected">#6366F1</color>
+    <color name="bottom_nav_unselected">#9CA3AF</color>
+    <color name="bottom_nav_background">#FFFFFF</color>
+
+    <!-- Card Colors -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_shadow">#1F29371A</color>
+
+    <!-- Divider Colors -->
+    <color name="divider">#E5E7EB</color>
+    <color name="divider_dark">#374151</color>
+
+    <!-- Splash Screen Colors -->
+    <color name="splash_primary">#6366F1</color>
+    <color name="splash_secondary">#8B5CF6</color>
+
+    <color name="white_semi_transparent">#D0FFFFFF</color>
+</resources>

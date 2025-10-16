@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,60m-50,0a50,50 0,1 1,100 0a50,50 0,1 1,-100 0" />
+
+    <!-- Heart Shape -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M60,85L45,70c-8,-8 -8,-20 0,-28c8,-8 20,-8 28,0l2,2l2,-2c8,-8 20,-8 28,0c8,8 8,20 0,28L60,85z" />
+
+    <!-- Plus Sign in Heart -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,50L60,70M50,60L70,60"
+        android:strokeWidth="3"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+
+    <!-- Pulse Line -->
+    <path
+        android:strokeColor="#6366F1"
+        android:strokeWidth="2"
+        android:pathData="M20,35L30,35L35,25L40,45L45,35L55,35M65,35L75,35L80,25L85,45L90,35L100,35" />
+
+</vector>
